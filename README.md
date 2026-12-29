@@ -69,3 +69,10 @@ astro dev start
 
 * Integrar o **dbt (Data Build Tool)** para assumir o papel das transformações SQL, implementando testes automatizados (Testes de Singularidade e Não-Nulos) na camada Analytics.  
 * Configurar CI/CD via GitHub Actions para deploy automatizado das DAGs no ambiente cloud.
+
+---
+
+## **Author**
+
+**Keven Gomes** — Data Engineer  
+[Portfolio](https://kevengustavo.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/keven-gomes) · [GitHub](https://github.com/KevenGustavo)
